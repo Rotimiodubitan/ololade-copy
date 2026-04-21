@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=GadgetShop
+comment1.params=
+comment1.target=GadgetShop()
+comment10.params=e
+comment10.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment11.params=args
+comment11.target=void\ main(java.lang.String[])
+comment2.params=title\ color
+comment2.target=javax.swing.border.TitledBorder\ createSectionBorder(java.lang.String,\ java.awt.Color)
+comment3.params=field\ name
+comment3.target=java.lang.String\ readString(javax.swing.JTextField,\ java.lang.String)
+comment4.params=field\ name
+comment4.target=int\ readInt(javax.swing.JTextField,\ java.lang.String)
+comment5.params=field\ name
+comment5.target=double\ readDouble(javax.swing.JTextField,\ java.lang.String)
+comment6.params=
+comment6.target=void\ clearAllFields()
+comment7.params=
+comment7.target=void\ clearMobileFields()
+comment8.params=
+comment8.target=void\ clearMP3Fields()
+comment9.params=
+comment9.target=int\ getDisplayIndex()
+numComments=12
